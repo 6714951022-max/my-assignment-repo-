@@ -11,3 +11,6 @@
 3. รันคำสั่ง:
    ```bash
    docker-compose up -d
+
+แบบฝึกหัดที่ 1 
+<img width="1919" height="1079" alt="Screenshot 2026-12-04 143756" src="https://github.com/user-attachments/assets/1044122a-a01f-4e35-bdf0-6152bf659b23" />
