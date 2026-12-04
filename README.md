@@ -1,4 +1,3 @@
-<img width="1917" height="1031" alt="Screenshot 2026-12-04 150718" src="https://github.com/user-attachments/assets/09f525d7-c388-41e1-9be0-c100d7286886" /><img width="1919" height="997" alt="Screenshot 2026-12-04 150703" src="https://github.com/user-attachments/assets/176093e4-e092-4f66-956a-f7c2af3c87b8" /># ระบบตรวจสอบสถานะเซิร์ฟเวอร์ (Server Status Monitor)
 
 ระบบสำหรับตรวจสอบสถานะการเชื่อมต่อของเซิร์ฟเวอร์แบบ Real-time
 
